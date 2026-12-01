@@ -1,4 +1,4 @@
-# FUNCTION: Add a new student
+# FUNCTION: Add a new student Information
 from data_store import students_dic,find_student,get_student_identity,DEFAULT_MESSAGE
 def add_student():
     print("\n--- Add New Student ---")
